@@ -107,7 +107,7 @@ Fluttery can check for new releases automatically. Signed macOS bundles can inst
 
 Fluttery is developed by [Ashley Cox](https://ashleycox.co.uk) and is open-source software licensed under the [GNU General Public License, version 3](LICENSE). I welcome code contributions, see [contributing.md](contributing.md)
 
-Fluttery is provided without gaurantee as to its accuracy or suitiblity. Measurement accuracy depends on your computer's harddware, sound card or audio interface, and analogue test media.
+Fluttery is provided without guarantee as to its accuracy or suitability. Measurement accuracy depends on your computer's harddware, sound card or audio interface, and analogue test media.
 
 ## Support Fluttery
 
