@@ -1,6 +1,6 @@
 # Fluttery
 
-<img src="fluttery/assets/icon.png" alt="Fluttery icon, an amber analogue meter with a red needle" width="144">
+<img src="readme-icon.png" alt="Fluttery icon, an amber analogue meter with a red needle" width="144">
 
 Fluttery is a desktop application for servicing tape machines, calibrating turntables, and performing basic signal analysis without dedicated test equipment. It uses your computer's sound card or an external audio interface, and allows you to calibrate speed, measure wow & flutter, calibrate azimuth and measure crosstalk, measure distortion, and much more.
 
